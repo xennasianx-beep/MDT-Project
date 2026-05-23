@@ -1,0 +1,38 @@
+{
+  "31.58.143.82:7777": {
+    "syntax": {
+      "arrest": "/arrest $PLAYERID $MINUTES",
+      "ticket": "/ticket $PLAYERID $AMOUNT $REASON"
+    },
+    "mdcEnabled": true,
+    "mdcConditions": [
+      {
+        "isInVehicle": true,
+        "allowedVehicles": [
+          596,
+          597,
+          598,
+          599
+        ]
+      },
+      {
+        "isInVehicle": false,
+        "charCoordinates": [
+          1622.9535,
+          -71.9412
+        ]
+      }
+    ],
+    "accounts": 
+      [
+  {
+    "user": "Knox_Trias",
+    "password": "11",
+    "ranks": "-------------",
+    "badge": "Chief of Police"
+  }
+]
+  }
+}
+
+
