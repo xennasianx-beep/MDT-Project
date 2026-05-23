@@ -1,5 +1,5 @@
 {
-  "31.58.143.82:7777": {
+  "104.234.180.197:7777": {
     "syntax": {
       "arrest": "/arrest $PLAYERID $MINUTES",
       "ticket": "/ticket $PLAYERID $AMOUNT $REASON"
