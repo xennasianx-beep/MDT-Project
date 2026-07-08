@@ -1,5 +1,5 @@
 {
-  "104.234.180.197:7777": {
+  "104.234.180.88:7777": {
     "syntax": {
       "arrest": "/arrest $PLAYERID $MINUTES",
       "ticket": "/ticket $PLAYERID $AMOUNT $REASON"
@@ -26,10 +26,10 @@
     "accounts": 
       [
   {
-    "user": "Knox_Trias",
+    "user": "Alaric_Street_Trias",
     "password": "1111",
     "ranks": "-------------",
-    "badge": "Chief of Police"
+    "badge": "Lieutenant General"
   }
 ]
   }
